@@ -122,6 +122,7 @@ export default defineConfig({
           { text: '后端专栏', link: '/posts/backend/' },
           { text: '算法专栏', link: '/posts/algorithm/' },
           { text: '前端专栏', link: '/posts/frontend/' },
+          { text: 'AI 专栏', link: '/posts/ai/' },
           { text: '学校学习相关', link: '/posts/sundries/' }
         ]
       },
@@ -227,6 +228,18 @@ export default defineConfig({
         useTitleFromFileHeading: true,
         useTitleFromFrontmatter: true,
         debugPrint: false
+      },
+      {
+        documentRootPath: 'docs',
+        scanStartPath: 'posts/ai',
+        resolvePath: '/posts/ai/',
+        collapsible: true,
+        collapsed: true,
+        useTitleFromFileHeading: true,
+        useTitleFromFrontmatter: true,
+        // 专题按入门顺序显示，专题内的新笔记按整理日期自动排列。
+        manualSortFileNameByPriority: ['RAG', 'AI Agent'],
+        sortMenusByFrontmatterDate: true
       },
       {
         documentRootPath: 'docs',
